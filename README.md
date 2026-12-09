@@ -35,3 +35,5 @@ due to fever i am writing this
 #same today 
 
 #I will get job
+
+#Next day loss
